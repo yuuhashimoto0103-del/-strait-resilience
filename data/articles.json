@@ -1,5 +1,41 @@
 [
   {
+    "id": "472afa0ca95034f8",
+    "date": "2026-11-30",
+    "source": "파이낸셜뉴스",
+    "source_lang": "EN",
+    "category": "Japan-Korea",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aGZHYS1vNnJYRGZmdjNrSHVDWkR1MjFpRXdmMm1fUmVvTmw1UmdnZnp3bXQtRTRKc1NIOTM4RUdjemlpZXFKRE9LQmw3eVlMUjF1Ymc4WW4?oc=5",
+    "original_title": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel - 파이낸셜뉴스",
+    "original_summary": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel 파이낸셜뉴스",
+    "tags": [
+      "Japan-Korea"
+    ],
+    "ja_title": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel - 파이낸셜뉴스",
+    "ko_title": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel - 파이낸셜뉴스",
+    "ja_summary": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel 파이낸셜뉴스",
+    "ko_summary": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel 파이낸셜뉴스",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "154e05f17a835c09",
+    "date": "2026-11-30",
+    "source": "디지털투데이",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbl9iNGREVG9yWm1iWXU2RjNtdHpBQWFKakk2YTc0NFFHOTAzRTNfX2pFX2txUXZoNEpGWDNqMHBlRWgxbHpuWXhONmlsa1FPSTlGQ0tuRTlNUWRkR1o4UnpUcWVnMTg4b21pSldrWXZJM21sREE1ODlNa1lpSC0tZzNoS1pkc3I2bjgtS3hKTEcteEs4WWZBZHpvMGtKUGFrbGdTYmw5NTdQYllnYkV1eFlsR3BQU1BXaU15N2R3?oc=5",
+    "original_title": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC - 디지털투데이",
+    "original_summary": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC 디지털투데이",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC - 디지털투데이",
+    "ko_title": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC - 디지털투데이",
+    "ja_summary": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC 디지털투데이",
+    "ko_summary": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC 디지털투데이",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "93eea7d2ac5f8d63",
     "date": "2026-11-28",
     "source": "Digital Watch Observatory",
@@ -15,24 +51,6 @@
     "ko_title": "South Korea and Japan expand semiconductor and AI ties - Digital Watch Observatory",
     "ja_summary": "South Korea and Japan expand semiconductor and AI ties Digital Watch Observatory",
     "ko_summary": "South Korea and Japan expand semiconductor and AI ties Digital Watch Observatory",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "f4fa04e4353c1188",
-    "date": "2026-11-19",
-    "source": "Reuters",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1pDUGRULVJNeGdkT21ERVNzMEl6RHJKTEtLRWFFQjFpYjdxWU5NMmM3Zl8zUzlHQUd3UzJlNE1UV2tlZnZFTEZrNnRKSWU1Y1lkSU1ISmF6U1JGNWNEeUJETVpHNDI5QTEwMWJTTmRraUgyaDR2RUJ1UlRadVJZMW9MUTZCeXdpZHRZRWl1X1VIZ0xBbllSWEUxMGxmdmllVFgxbmxuTmljOFFBTUkyUGR2NDRfTmM0Rm5xcXFxaHk?oc=5",
-    "original_title": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say - Reuters",
-    "original_summary": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say Reuters",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say - Reuters",
-    "ko_title": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say - Reuters",
-    "ja_summary": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say Reuters",
-    "ko_summary": "TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say Reuters",
     "translation_status": "pending_api_key"
   }
 ]
