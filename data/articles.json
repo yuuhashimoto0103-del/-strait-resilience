@@ -1,23 +1,5 @@
 [
   {
-    "id": "472afa0ca95034f8",
-    "date": "2026-11-30",
-    "source": "파이낸셜뉴스",
-    "source_lang": "EN",
-    "category": "Japan-Korea",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aGZHYS1vNnJYRGZmdjNrSHVDWkR1MjFpRXdmMm1fUmVvTmw1UmdnZnp3bXQtRTRKc1NIOTM4RUdjemlpZXFKRE9LQmw3eVlMUjF1Ymc4WW4?oc=5",
-    "original_title": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel - 파이낸셜뉴스",
-    "original_summary": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel 파이낸셜뉴스",
-    "tags": [
-      "Japan-Korea"
-    ],
-    "ja_title": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel - 파이낸셜뉴스",
-    "ko_title": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel - 파이낸셜뉴스",
-    "ja_summary": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel 파이낸셜뉴스",
-    "ko_summary": "South Korean, Japanese Lawmakers Push Stronger Semiconductor, AI Ties and Easier Travel 파이낸셜뉴스",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "154e05f17a835c09",
     "date": "2026-11-30",
     "source": "디지털투데이",
@@ -36,24 +18,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "93eea7d2ac5f8d63",
-    "date": "2026-11-28",
-    "source": "Digital Watch Observatory",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBka3dGYWJZeHpsdFlCUHZxM3NPZm9kNzJkM3lsbENLOHU2WUhEb2hobDVfTWxOUGZpRG93b3I0S0VzVUhCTl96QUQ2dnowM3hjZmh3VlF4UmFhU1YyTDZSckRENFExT0g1QUtxUTZNQjdIU2hiWkE5bGhMM1U?oc=5",
-    "original_title": "South Korea and Japan expand semiconductor and AI ties - Digital Watch Observatory",
-    "original_summary": "South Korea and Japan expand semiconductor and AI ties Digital Watch Observatory",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "South Korea and Japan expand semiconductor and AI ties - Digital Watch Observatory",
-    "ko_title": "South Korea and Japan expand semiconductor and AI ties - Digital Watch Observatory",
-    "ja_summary": "South Korea and Japan expand semiconductor and AI ties Digital Watch Observatory",
-    "ko_summary": "South Korea and Japan expand semiconductor and AI ties Digital Watch Observatory",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "21ca0e5c178a42e0",
     "date": "2026-11-25",
     "source": "Counterpoint Research",
@@ -69,24 +33,6 @@
     "ko_title": "Global Pure Foundry Market Share: Quarterly - Counterpoint Research",
     "ja_summary": "Global Pure Foundry Market Share: Quarterly Counterpoint Research",
     "ko_summary": "Global Pure Foundry Market Share: Quarterly Counterpoint Research",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "4ba46b3f36d807f1",
-    "date": "2026-11-20",
-    "source": "electronics.economictimes.indiatimes.com",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbnY3bGtGV05HWlM1RndOZTZmeUVxWGZCekpfZWhILWRtYUQ2dGFhMzh1ZTNZa0VYV01IQ2NMY0tqVUJXVjBiR0FlcUZ1bzdXbmktbnRnTmdEN0xEWXlSYTd0NHItdFF5cTg5cW9FQ1hQdDV4VlF1YWduN0NhME93NHRmcEZjeFFCQlNRS1l3WHNUTkVkRzBJM3FlNU05b3BoWjNDdjFCY2piWW5kR3VkLUV0cXRYLW9xM2FVMUxFYmdsYXcyNlJMLUdtNGJLSnNKSzNv0gHYAUFVX3lxTE5WRklENENaSkdMTmp5SUltRl9EY1hRQUU4UzdFS0o2akJ2Q2tFeVpNM0M1UHFwbmlLdWJHQzZkem1EN0RmLWdVMnZrUlVlUnpPS2tLUWYtRFZLSFA5T3ZRVjZjeVFURURjRi1MX2RDd3dfa20yUlkxdGU1REpFa2JrVXRob2JublVWLXV3SEZhTURDTnNqSGxWQV9GN2Q0b0ZjdVRQZFhnc2dKZ0pVQnRZR3VsX01xUDdKV01KVFVwa3ZEa3BKU3l0ZmpVS25BRXVjZlBaNHVxbw?oc=5",
-    "original_title": "TSMC tightens China AI chip curbs after new US rules: Report - electronics.economictimes.indiatimes.com",
-    "original_summary": "TSMC tightens China AI chip curbs after new US rules: Report electronics.economictimes.indiatimes.com",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "TSMC tightens China AI chip curbs after new US rules: Report - electronics.economictimes.indiatimes.com",
-    "ko_title": "TSMC tightens China AI chip curbs after new US rules: Report - electronics.economictimes.indiatimes.com",
-    "ja_summary": "TSMC tightens China AI chip curbs after new US rules: Report electronics.economictimes.indiatimes.com",
-    "ko_summary": "TSMC tightens China AI chip curbs after new US rules: Report electronics.economictimes.indiatimes.com",
     "translation_status": "pending_api_key"
   }
 ]
