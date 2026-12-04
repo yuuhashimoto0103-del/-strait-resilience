@@ -1,5 +1,23 @@
 [
   {
+    "id": "91f52cc9b00c08d0",
+    "date": "2026-12-04",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EcWdsc21mdVJmR0tWLUlnMlBxWWl1ZDFmSjF0Ti0yQ1N3aEVkNWdXZ05TTWxDVUR2VVppYTh5X0JzaEU4aDRfbDBDSGJqeC00Qmk5eG1Tb0pCaWZ1NlJHNl85MG16U1k?oc=5",
+    "original_title": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 - THE ELEC, Korea Electronics Industry Media",
+    "original_summary": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 THE ELEC, Korea Electronics Industry Media",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 - THE ELEC, Korea Electronics Industry Media",
+    "ko_title": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 - THE ELEC, Korea Electronics Industry Media",
+    "ja_summary": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 THE ELEC, Korea Electronics Industry Media",
+    "ko_summary": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 THE ELEC, Korea Electronics Industry Media",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "473b363f5bc8f04d",
     "date": "2026-12-04",
     "source": "머니투데이",
@@ -72,24 +90,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "7c10c67514363cf9",
-    "date": "2026-11-30",
-    "source": "TradingKey",
-    "source_lang": "EN",
-    "category": "Japan-Korea",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSlEwajN3OVFLaDdDQ2FJNm5qVVN5NkNOZFY4ZS16eXFTZzR6UURMb2dCVjI1Q2doM2VNOVpORnRyU2QtUjFpOGpvYnZwTEVvUEZ6S1hvRjFkR2wxNlRKYmt5aHV5V2RvanJXWE9EbzlDNnU1OVBNOXktaE05U21GeGFYQkVkR3MxRVpCVzFCZmdkeU56eGhzeXFMNmFoRG9jbXowbUU1YS1DV3UzOG95c2o2bTlnVEdPNmo0N3VJTlVHNF9xdWFYUGlvSWJraGp4SjR0Sl93?oc=5",
-    "original_title": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain Over 4%, Kioxia Advances Over 5% - TradingKey",
-    "original_summary": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain Over 4%, Kioxia Advances Over 5% TradingKey",
-    "tags": [
-      "Japan-Korea"
-    ],
-    "ja_title": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain Over 4%, Kioxia Advances Over 5% - TradingKey",
-    "ko_title": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain Over 4%, Kioxia Advances Over 5% - TradingKey",
-    "ja_summary": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain Over 4%, Kioxia Advances Over 5% TradingKey",
-    "ko_summary": "Japan, South Korea Stocks Rally as Kospi Jumps Over 3%; SK Hynix, SoftBank Gain Over 4%, Kioxia Advances Over 5% TradingKey",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "543345be7a3eb5f7",
     "date": "2026-11-30",
     "source": "semivision",
@@ -105,6 +105,24 @@
     "ko_title": "From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain - semivision",
     "ja_summary": "From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain semivision",
     "ko_summary": "From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain semivision",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "154e05f17a835c09",
+    "date": "2026-11-30",
+    "source": "디지털투데이",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbl9iNGREVG9yWm1iWXU2RjNtdHpBQWFKakk2YTc0NFFHOTAzRTNfX2pFX2txUXZoNEpGWDNqMHBlRWgxbHpuWXhONmlsa1FPSTlGQ0tuRTlNUWRkR1o4UnpUcWVnMTg4b21pSldrWXZJM21sREE1ODlNa1lpSC0tZzNoS1pkc3I2bjgtS3hKTEcteEs4WWZBZHpvMGtKUGFrbGdTYmw5NTdQYllnYkV1eFlsR3BQU1BXaU15N2R3?oc=5",
+    "original_title": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC - 디지털투데이",
+    "original_summary": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC 디지털투데이",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC - 디지털투데이",
+    "ko_title": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC - 디지털투데이",
+    "ja_summary": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC 디지털투데이",
+    "ko_summary": "Xinde Semiconductor expands AI packaging investment to narrow gap with TSMC 디지털투데이",
     "translation_status": "pending_api_key"
   },
   {
