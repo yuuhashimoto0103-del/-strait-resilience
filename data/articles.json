@@ -1,5 +1,59 @@
 [
   {
+    "id": "a0b5832d97e0eb72",
+    "date": "2026-12-08",
+    "source": "ConstructConnect News",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1JoWGJDdU5mNk01R0tmV0xERXFGVXhsZHp4cEVMU25PVk1pNFFuSjdPeDJEQ3czbVhZenl3YlhEbjZNekNkaldmT1BvLU5xTVBSdndvTWFwbG9TeXBOVVMxeWVURW9DMG9XdFJnYkN0ZEJSSDRHT1g0ekZtV0NiVWl1bWU5S2JJdzc4MXpTWk0xUXhhNkN4MkJnTXNLWl960gGgAUFVX3lxTE5zUmhYYkN1TmY2TTVHS2ZXTERFcUZVeGxkenhwRUxTbk9WTWk0UW5KN094MkRDdzNtWFl6eXdiWERuNk16Q2RqV2ZPUG8tTnFNUFJ2d29NYXBsb1N5cE5VUzF5ZVRFb0Mwb1d0UmdiQ3RkQlJINEdPWDR6Rm1XQ2JVaXVtZTlLYkl3NzgxelNaTTFReGE2Q3gyQmdNc0taX3o?oc=5",
+    "original_title": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab - ConstructConnect News",
+    "original_summary": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab ConstructConnect News",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab - ConstructConnect News",
+    "ko_title": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab - ConstructConnect News",
+    "ja_summary": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab ConstructConnect News",
+    "ko_summary": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab ConstructConnect News",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "7aabdb1974a40117",
+    "date": "2026-12-07",
+    "source": "Manufacturing Digital",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVJQY3V0dEhYSHRqMDJnSVdVUFVhVDl5WWRITW1SWHNoRlJRYkJkQ3B5WVZxNHJCV2tQdHdaWnVDM1A1aXhKczJSOHpNNUJ5REJxZWMxUWZaLXM1WGlxampzZWs5UG93VEtzaEt5NzZnVW94NW13WHdNdGJaOTdwNEJ0WlZGVFJyTy1fcTFiWWU4MWFyRklxcUo1NHl0Q09fMTVoMQ?oc=5",
+    "original_title": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout - Manufacturing Digital",
+    "original_summary": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout Manufacturing Digital",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout - Manufacturing Digital",
+    "ko_title": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout - Manufacturing Digital",
+    "ja_summary": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout Manufacturing Digital",
+    "ko_summary": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout Manufacturing Digital",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "6ea122961696832f",
+    "date": "2026-12-07",
+    "source": "Thomasnet",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUNFRzRpU1pDX3ZQRE1wb0JoMmVJUGNWd3VBWDhOcEtqMThuVUdmMmE3RHJDa0lMcDhfbExQWlhuM2VfVlBhcXdHTGllQUs2TnhLdWwxZEFYS1hSVmdpRFE4NnRWRXRJYmc5My1GZWJ2V1dWMkx4NVZodDBDUWxRbFRmRS1xQk8xdUtWak5JY0ppQQ?oc=5",
+    "original_title": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub - Thomasnet",
+    "original_summary": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub Thomasnet",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub - Thomasnet",
+    "ko_title": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub - Thomasnet",
+    "ja_summary": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub Thomasnet",
+    "ko_summary": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub Thomasnet",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "014f7295952dcd34",
     "date": "2026-12-06",
     "source": "Taiwan News",
@@ -51,42 +105,6 @@
     "ko_title": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC - 머니투데이",
     "ja_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
     "ko_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "2087c187e59d2eb6",
-    "date": "2026-12-03",
-    "source": "TelecomLead",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmNSM01TRFE0dld4TG1VYTNkWGFYcl9SUXoxQXlKcFAxd3llZ1ViMlYyWnlfVUE0UmNhZFBxSldGdjA2RVpvS2l4SHpEVEhSVHpERzhsSWhuN0c3VlVDcTJ4MzI3Ml84NzZQWUtkbDZJdzJ1cXZZRDhGSXJXQnozVk9YVTY1cVJiMzZ0NWwzdUVXV0V5Mk1HZjFwS000d25wX1o4WmUtQi1NV0tiY2FwVTVIanhLMXVPalNTdVR4Z0RlWEt3eHBRT2cyLXBsQnFjTXdxQldma9IB3wFBVV95cUxPMTVycXQtMTFwNl9aVWpsV2M4R3B2WGlrUFNXS2dDQVZpOXI1QV9PTFE3UmxKYjQ4cEtLZFZ0bENfcHhqWjBIdkxYVy1veEs4SHJRb3FoRTZqRllod1VnM3pTR1JaV09qRm1IWjRXVkF0TEYxcU5YNVZtR0lUdHBqeHk5cGYzT0F3QnFWWGZIbmNjQ2JVVF9DT2xJVWtnbWFyTjdtdHV2QXVVa1llSGxGY3BjRDZKWEdab1MyaWZGUTRWZUdSeU10OUh6WjVpQmhPbDNuVS1RSkFNMFJrSTdV?oc=5",
-    "original_title": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments - TelecomLead",
-    "original_summary": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments TelecomLead",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments - TelecomLead",
-    "ko_title": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments - TelecomLead",
-    "ja_summary": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments TelecomLead",
-    "ko_summary": "Top Semiconductor Foundries in 2027: Customers, AI Chip Manufacturing, Revenue and Fab Investments TelecomLead",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "cb2fc2d26ecac105",
-    "date": "2026-12-02",
-    "source": "BigGo Finance",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpa1FHckxJek9lRFQ4MF9uSGFWRkVsWUExcVJZNnZkQUxXMmliazhoQUVjOUJKcHJ4NU1MLW9DenB4dldPZk5FelY5eXk5RjNrZFdka2dHMW02bDIyeEVsZ1FFbUQ1ZGNQSFBmRC1ZdXRUSXNUd3c?oc=5",
-    "original_title": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation - BigGo Finance",
-    "original_summary": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation BigGo Finance",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation - BigGo Finance",
-    "ko_title": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation - BigGo Finance",
-    "ja_summary": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation BigGo Finance",
-    "ko_summary": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation BigGo Finance",
     "translation_status": "pending_api_key"
   },
   {
