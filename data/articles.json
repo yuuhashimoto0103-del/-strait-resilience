@@ -1,5 +1,23 @@
 [
   {
+    "id": "0da11402e03a03d7",
+    "date": "2026-12-10",
+    "source": "Businesskorea",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sd00yVE9fTXpoZ0poMUIyak91TWV6eklGMWNPa0FVc1Z3Qmc1ejlINHJ5Y3hMTzJQTG85a2xqcDZ2MXNUdFdVRExhTXUtbVdBUjVUa2dDbFhycW9sTEhPTUxQQ3hkOGk0RjNreHlqVDkycGpE?oc=5",
+    "original_title": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In - Businesskorea",
+    "original_summary": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In Businesskorea",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In - Businesskorea",
+    "ko_title": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In - Businesskorea",
+    "ja_summary": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In Businesskorea",
+    "ko_summary": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In Businesskorea",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "2c2aa8ce9ff3db6f",
     "date": "2026-12-09",
     "source": "Cleanroom Technology",
@@ -87,42 +105,6 @@
     "ko_title": "Taiwan seeks deeper security cooperation with Europe - Taiwan News",
     "ja_summary": "Taiwan seeks deeper security cooperation with Europe Taiwan News",
     "ko_summary": "Taiwan seeks deeper security cooperation with Europe Taiwan News",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "91f52cc9b00c08d0",
-    "date": "2026-12-04",
-    "source": "THE ELEC, Korea Electronics Industry Media",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EcWdsc21mdVJmR0tWLUlnMlBxWWl1ZDFmSjF0Ti0yQ1N3aEVkNWdXZ05TTWxDVUR2VVppYTh5X0JzaEU4aDRfbDBDSGJqeC00Qmk5eG1Tb0pCaWZ1NlJHNl85MG16U1k?oc=5",
-    "original_title": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 - THE ELEC, Korea Electronics Industry Media",
-    "original_summary": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 THE ELEC, Korea Electronics Industry Media",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 - THE ELEC, Korea Electronics Industry Media",
-    "ko_title": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 - THE ELEC, Korea Electronics Industry Media",
-    "ja_summary": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 THE ELEC, Korea Electronics Industry Media",
-    "ko_summary": "TechInsights Sees Advanced Packaging Shortage in 2027, PLP Mass Production From 2029 THE ELEC, Korea Electronics Industry Media",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "473b363f5bc8f04d",
-    "date": "2026-12-04",
-    "source": "머니투데이",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44eG5Sa1ZpU2E4U2FBTkFKZy13ZnQ5czZoMVo1U2hlSmxPclRlVTNzb3ZpNnJOMWE3c2E1RDMtWWFneWpsNnpjc3lUZ2VwQzhvZHpLNHNaSlBHT05HM3dFa2lSZW82blplNENV?oc=5",
-    "original_title": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC - 머니투데이",
-    "original_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC - 머니투데이",
-    "ko_title": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC - 머니투데이",
-    "ja_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
-    "ko_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
     "translation_status": "pending_api_key"
   },
   {
