@@ -1,5 +1,23 @@
 [
   {
+    "id": "2c2aa8ce9ff3db6f",
+    "date": "2026-12-09",
+    "source": "Cleanroom Technology",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
+    "original_title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
+    "original_summary": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn Cleanroom Technology",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
+    "ko_title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
+    "ja_summary": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn Cleanroom Technology",
+    "ko_summary": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn Cleanroom Technology",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "a0b5832d97e0eb72",
     "date": "2026-12-08",
     "source": "ConstructConnect News",
@@ -105,6 +123,24 @@
     "ko_title": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC - 머니투데이",
     "ja_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
     "ko_summary": "Intel VP Lee Seok-hee says HBM validation completed with all three memory makers, challenges TSMC 머니투데이",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "cb2fc2d26ecac105",
+    "date": "2026-12-02",
+    "source": "BigGo Finance",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpa1FHckxJek9lRFQ4MF9uSGFWRkVsWUExcVJZNnZkQUxXMmliazhoQUVjOUJKcHJ4NU1MLW9DenB4dldPZk5FelY5eXk5RjNrZFdka2dHMW02bDIyeEVsZ1FFbUQ1ZGNQSFBmRC1ZdXRUSXNUd3c?oc=5",
+    "original_title": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation - BigGo Finance",
+    "original_summary": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation BigGo Finance",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation - BigGo Finance",
+    "ko_title": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation - BigGo Finance",
+    "ja_summary": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation BigGo Finance",
+    "ko_summary": "Fidelity 2027 Outlook: AI Enters Profit-Verification Phase; Taiwan and South Korea to Expand Semiconductor Capacity, China on Dual-Track Transformation BigGo Finance",
     "translation_status": "pending_api_key"
   },
   {
