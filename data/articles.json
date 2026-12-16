@@ -1,5 +1,23 @@
 [
   {
+    "id": "d0b0f04b865b0b97",
+    "date": "2026-12-15",
+    "source": "동아비즈니스리뷰",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iZW1ncVlzemhKcV9pX1Q4RlozeVljUWZBVUdtX0QzLUc2V3piLThGaTlLbl9LZ2g4XzZxVXB2R1I0VnlXUmh3SzlBYmszaUF6MmxPbGJjS1NMT3h5Vjd2X2RR?oc=5",
+    "original_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
+    "original_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
+    "ko_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
+    "ja_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
+    "ko_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "0b441b19ca54a944",
     "date": "2026-12-15",
     "source": "digitimes",
@@ -69,24 +87,6 @@
     "ko_title": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC - TelecomLead",
     "ja_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
     "ko_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "12b6cf1266c2222d",
-    "date": "2026-12-11",
-    "source": "Pulse 2.0",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnF3bUk3d0M0b3F6TzhJSVI0LTIwMmVReWdfSjF1V0hiRTE0eUFrb28wcVREYUxYNkR2NmRoM3dkV19nYlNYMk84bkZvRFVGNWpMLUQtdnoxQy1pM0JNQlB6NlZMX0hIR1pIMjk5Y3E2Z3lrOUJ4X1FjU2hXYkR3TG04Y2pkN0FCdk41bEREanBOMFJsdWUxOG5jOFJ4bTFYX3phSU1GMk1GbGg4R3BoeA?oc=5",
-    "original_title": "TSMC Breaks Ground On Fifth Arizona Fab And Unveils Expanded 2,000-Acre Semiconductor Campus - Pulse 2.0",
-    "original_summary": "TSMC Breaks Ground On Fifth Arizona Fab And Unveils Expanded 2,000-Acre Semiconductor Campus Pulse 2.0",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "TSMC Breaks Ground On Fifth Arizona Fab And Unveils Expanded 2,000-Acre Semiconductor Campus - Pulse 2.0",
-    "ko_title": "TSMC Breaks Ground On Fifth Arizona Fab And Unveils Expanded 2,000-Acre Semiconductor Campus - Pulse 2.0",
-    "ja_summary": "TSMC Breaks Ground On Fifth Arizona Fab And Unveils Expanded 2,000-Acre Semiconductor Campus Pulse 2.0",
-    "ko_summary": "TSMC Breaks Ground On Fifth Arizona Fab And Unveils Expanded 2,000-Acre Semiconductor Campus Pulse 2.0",
     "translation_status": "pending_api_key"
   },
   {
