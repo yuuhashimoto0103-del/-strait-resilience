@@ -1,5 +1,23 @@
 [
   {
+    "id": "66b49173120da8c7",
+    "date": "2026-12-16",
+    "source": "The Korea Times",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd01OZUZsVzJseXRPS2JLS25LUnpDZzdJNUU3Q0xBMGQyVTZiVXNYTGp5RVlxX0t3bm5fX3lJQ1NQdXBfTUlrLWkydjhOTWc0Zk1aOHFEMGowZ0U4dFZadnIxNmtDVnFjQlF2aEhsM092X2RtTk1GUlRlZkRHR29FVkpZQkRzN0R6akt6QjlaLWFUTVdCTmZTNlo4NTU5REkwUC1Cd9IBqgFBVV95cUxNc3RFTGRtRUs0WkY2WGhKVnJTRTlUQ2JtS044eGtRZGhPOHRfMWY2UWV3a2FxMi1DUmpaTktVWFREc1JiOXUyZmJWRC1KT0wtTy1ZUHFWNjN1QUJmeHpQTlotcmdsN3VScnZKRWxEWXVhOWVQRjRWN1l1UFRoUGRJcTlCVXZTYkNEYnlYZ2YtWHlwbmh2TWxMd0FGU0JOSFhFUHF6ZjRhRVFsUQ?oc=5",
+    "original_title": "Taiwan, Japan sign economic pact covering semiconductors, AI - The Korea Times",
+    "original_summary": "Taiwan, Japan sign economic pact covering semiconductors, AI The Korea Times",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Taiwan, Japan sign economic pact covering semiconductors, AI - The Korea Times",
+    "ko_title": "Taiwan, Japan sign economic pact covering semiconductors, AI - The Korea Times",
+    "ja_summary": "Taiwan, Japan sign economic pact covering semiconductors, AI The Korea Times",
+    "ko_summary": "Taiwan, Japan sign economic pact covering semiconductors, AI The Korea Times",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "d0b0f04b865b0b97",
     "date": "2026-12-15",
     "source": "동아비즈니스리뷰",
@@ -87,24 +105,6 @@
     "ko_title": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC - TelecomLead",
     "ja_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
     "ko_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "0da11402e03a03d7",
-    "date": "2026-12-10",
-    "source": "Businesskorea",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sd00yVE9fTXpoZ0poMUIyak91TWV6eklGMWNPa0FVc1Z3Qmc1ejlINHJ5Y3hMTzJQTG85a2xqcDZ2MXNUdFdVRExhTXUtbVdBUjVUa2dDbFhycW9sTEhPTUxQQ3hkOGk0RjNreHlqVDkycGpE?oc=5",
-    "original_title": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In - Businesskorea",
-    "original_summary": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In Businesskorea",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In - Businesskorea",
-    "ko_title": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In - Businesskorea",
-    "ja_summary": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In Businesskorea",
-    "ko_summary": "TSMC Widens Foundry Lead as Samsung Slips Amid SMIC Closing In Businesskorea",
     "translation_status": "pending_api_key"
   },
   {
