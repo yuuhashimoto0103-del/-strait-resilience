@@ -1,20 +1,56 @@
 [
   {
-    "id": "66b49173120da8c7",
-    "date": "2026-12-16",
-    "source": "The Korea Times",
+    "id": "e762d6bb0065fe62",
+    "date": "2026-12-17",
+    "source": "매일경제",
     "source_lang": "EN",
     "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd01OZUZsVzJseXRPS2JLS25LUnpDZzdJNUU3Q0xBMGQyVTZiVXNYTGp5RVlxX0t3bm5fX3lJQ1NQdXBfTUlrLWkydjhOTWc0Zk1aOHFEMGowZ0U4dFZadnIxNmtDVnFjQlF2aEhsM092X2RtTk1GUlRlZkRHR29FVkpZQkRzN0R6akt6QjlaLWFUTVdCTmZTNlo4NTU5REkwUC1Cd9IBqgFBVV95cUxNc3RFTGRtRUs0WkY2WGhKVnJTRTlUQ2JtS044eGtRZGhPOHRfMWY2UWV3a2FxMi1DUmpaTktVWFREc1JiOXUyZmJWRC1KT0wtTy1ZUHFWNjN1QUJmeHpQTlotcmdsN3VScnZKRWxEWXVhOWVQRjRWN1l1UFRoUGRJcTlCVXZTYkNEYnlYZ2YtWHlwbmh2TWxMd0FGU0JOSFhFUHF6ZjRhRVFsUQ?oc=5",
-    "original_title": "Taiwan, Japan sign economic pact covering semiconductors, AI - The Korea Times",
-    "original_summary": "Taiwan, Japan sign economic pact covering semiconductors, AI The Korea Times",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ZkdGTUg1MUhRVHBpWUowNm91VlNzdmdOemJJemRuMVoySE43UlZXdFA1T3U3T1VMdWpzb2xLck9kR2VZZGtlRGFoS2pmV0tfTTdn?oc=5",
+    "original_title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
+    "original_summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf 매일경제",
     "tags": [
       "Semiconductor"
     ],
-    "ja_title": "Taiwan, Japan sign economic pact covering semiconductors, AI - The Korea Times",
-    "ko_title": "Taiwan, Japan sign economic pact covering semiconductors, AI - The Korea Times",
-    "ja_summary": "Taiwan, Japan sign economic pact covering semiconductors, AI The Korea Times",
-    "ko_summary": "Taiwan, Japan sign economic pact covering semiconductors, AI The Korea Times",
+    "ja_title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
+    "ko_title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
+    "ja_summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf 매일경제",
+    "ko_summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf 매일경제",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "0761b04b5619db37",
+    "date": "2026-12-17",
+    "source": "Businesskorea",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBta1BSWDJpMk9pSVhjRFVEeHpaNnFoSWNmRm9XN3hhQTk4VlQ2ak5MZGh1cE1pMm5fbS0tT21mSEN1Vnpia01RTnNiUUwwTjNBNHl3TEt3VFUtQ1JZT0N6U2c5NEZMY3ZWd1hCcjNfWDNoLUpf?oc=5",
+    "original_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "original_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "ko_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "ja_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "ko_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "b4e7f55d121322ab",
+    "date": "2026-12-16",
+    "source": "Semiconductor Industry Association | SIA",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3BQT0ZXekVwWXVTUjJ6QlVCNDJNamxoQ0MyUHJSSGhvSy1FSTNzU0RkeU1GSzNQNlltNnBMWUN6NFNtamxuU1N5TGE2cjZCcDVVVlRCQjUwVUdFbDBib19TMVZTVEtCakRTRlJPWjkyT2N0alUtUlFTMEV1TVN6aUpmVlhKb191QXNXNUZVeFJlUUZXMVlLcjI0a2ZyMnU5anBvRE45VnVCRm9RbjQ3d010R3B2eDQySnJz?oc=5",
+    "original_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
+    "original_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
+    "ko_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
+    "ja_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
+    "ko_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
     "translation_status": "pending_api_key"
   },
   {
