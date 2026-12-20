@@ -1,5 +1,59 @@
 [
   {
+    "id": "fa66516fa2486f98",
+    "date": "2026-12-20",
+    "source": "Taiwan News",
+    "source_lang": "EN",
+    "category": "Security",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBybkJCdEZfZnB3d2QzYm5kT1A0UXZ3bmhqRWh3aUd0Z0tUb2NrTFhuRDVtQUcteFVTZkVVUnQ2YUp6LUVGS196NXlYMTlhVkd2dmxiOQ?oc=5",
+    "original_title": "Taiwan envoy urges India to take stronger stance on strait security - Taiwan News",
+    "original_summary": "Taiwan envoy urges India to take stronger stance on strait security Taiwan News",
+    "tags": [
+      "Security"
+    ],
+    "ja_title": "Taiwan envoy urges India to take stronger stance on strait security - Taiwan News",
+    "ko_title": "Taiwan envoy urges India to take stronger stance on strait security - Taiwan News",
+    "ja_summary": "Taiwan envoy urges India to take stronger stance on strait security Taiwan News",
+    "ko_summary": "Taiwan envoy urges India to take stronger stance on strait security Taiwan News",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "9dc0d5b4e9dd962e",
+    "date": "2026-12-20",
+    "source": "Focus Taiwan",
+    "source_lang": "EN",
+    "category": "Security",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMUR6QW5JUnVvLU80aWFEaVd4UjUzcExINXZROWFlVjN5Rmw0QW1DZkpTQ1Zoc0lVZmZTMFZvNnVETUFRSmMxb1pmUDFyYjlLRVdTR3V2WQ?oc=5",
+    "original_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
+    "original_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy Focus Taiwan",
+    "tags": [
+      "Security"
+    ],
+    "ja_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
+    "ko_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
+    "ja_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy Focus Taiwan",
+    "ko_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy Focus Taiwan",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "4ace633baca1f1cf",
+    "date": "2026-12-19",
+    "source": "TradingKey",
+    "source_lang": "EN",
+    "category": "Japan-Korea",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcFRpR3JfZWFLb2lkOHZodlQzT0IxdUNLVGg0VER1NmQ4dXgxam43aWJQZk9ZS3c2bUhmbzVXUU1sbjFsQ01hb2c2ajBOWUpZYU1VVVhXczV2eHhWbXA0R1NXTHNEa0ZTaVplNjNoRWtNSVNSMHdjem5xX1RtQ0QwcmpQZ0VfWTcweW9xa1RCYjNDLVg5R3lJREdQVzk3N19nR2VQVG9QZ0pFbUVZLXlGc0lsTlpfaXFjcDJNY2VsTnFfQTgwQzlleUUtZ1JLT2FxdkdpSVNaMVA1M3RXUmF6VlNKSVhnS2c?oc=5",
+    "original_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "original_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "tags": [
+      "Japan-Korea"
+    ],
+    "ja_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "ko_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "ja_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "ko_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "e09e942fec418c03",
     "date": "2026-12-18",
     "source": "IntelliNews",
@@ -33,24 +87,6 @@
     "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
     "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "4ace633baca1f1cf",
-    "date": "2026-12-18",
-    "source": "TradingKey",
-    "source_lang": "EN",
-    "category": "Japan-Korea",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcFRpR3JfZWFLb2lkOHZodlQzT0IxdUNLVGg0VER1NmQ4dXgxam43aWJQZk9ZS3c2bUhmbzVXUU1sbjFsQ01hb2c2ajBOWUpZYU1VVVhXczV2eHhWbXA0R1NXTHNEa0ZTaVplNjNoRWtNSVNSMHdjem5xX1RtQ0QwcmpQZ0VfWTcweW9xa1RCYjNDLVg5R3lJREdQVzk3N19nR2VQVG9QZ0pFbUVZLXlGc0lsTlpfaXFjcDJNY2VsTnFfQTgwQzlleUUtZ1JLT2FxdkdpSVNaMVA1M3RXUmF6VlNKSVhnS2c?oc=5",
-    "original_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
-    "original_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
-    "tags": [
-      "Japan-Korea"
-    ],
-    "ja_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
-    "ko_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
-    "ja_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
-    "ko_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
     "translation_status": "pending_api_key"
   },
   {
