@@ -1,5 +1,23 @@
 [
   {
+    "id": "e09e942fec418c03",
+    "date": "2026-12-18",
+    "source": "IntelliNews",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHd5dk9EZ1duWUt2SUdxMjdKdXVCZUxLLTZjYzRpNGQtUjJPWlZyZEFnTnlsU190ekhNdTZCcHpSWG5RbUI4YzRiNWlTMzh5ZjlzVlVKemFWYzdUWEhNWVg4OTE3ZEU1Y29YZjBVMTJ0b3FicWkxUEI2TnhtUndIMkxmVGJxck0tOWdOS0xILXRjcTdyRFJubjJuN3pvVkVydnFZ?oc=5",
+    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "9d36d582d245eee7",
     "date": "2026-12-18",
     "source": "Businesskorea",
@@ -15,6 +33,24 @@
     "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
     "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "4ace633baca1f1cf",
+    "date": "2026-12-18",
+    "source": "TradingKey",
+    "source_lang": "EN",
+    "category": "Japan-Korea",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcFRpR3JfZWFLb2lkOHZodlQzT0IxdUNLVGg0VER1NmQ4dXgxam43aWJQZk9ZS3c2bUhmbzVXUU1sbjFsQ01hb2c2ajBOWUpZYU1VVVhXczV2eHhWbXA0R1NXTHNEa0ZTaVplNjNoRWtNSVNSMHdjem5xX1RtQ0QwcmpQZ0VfWTcweW9xa1RCYjNDLVg5R3lJREdQVzk3N19nR2VQVG9QZ0pFbUVZLXlGc0lsTlpfaXFjcDJNY2VsTnFfQTgwQzlleUUtZ1JLT2FxdkdpSVNaMVA1M3RXUmF6VlNKSVhnS2c?oc=5",
+    "original_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "original_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "tags": [
+      "Japan-Korea"
+    ],
+    "ja_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "ko_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "ja_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "ko_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
     "translation_status": "pending_api_key"
   },
   {
@@ -54,6 +90,24 @@
     "translation_status": "pending_api_key"
   },
   {
+    "id": "0761b04b5619db37",
+    "date": "2026-12-17",
+    "source": "Businesskorea",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBta1BSWDJpMk9pSVhjRFVEeHpaNnFoSWNmRm9XN3hhQTk4VlQ2ak5MZGh1cE1pMm5fbS0tT21mSEN1Vnpia01RTnNiUUwwTjNBNHl3TEt3VFUtQ1JZT0N6U2c5NEZMY3ZWd1hCcjNfWDNoLUpf?oc=5",
+    "original_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "original_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "ko_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "ja_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "ko_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "b4e7f55d121322ab",
     "date": "2026-12-16",
     "source": "Semiconductor Industry Association | SIA",
@@ -69,6 +123,24 @@
     "ko_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
     "ja_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
     "ko_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "d0b0f04b865b0b97",
+    "date": "2026-12-15",
+    "source": "동아비즈니스리뷰",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iZW1ncVlzemhKcV9pX1Q4RlozeVljUWZBVUdtX0QzLUc2V3piLThGaTlLbl9LZ2g4XzZxVXB2R1I0VnlXUmh3SzlBYmszaUF6MmxPbGJjS1NMT3h5Vjd2X2RR?oc=5",
+    "original_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
+    "original_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
+    "ko_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
+    "ja_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
+    "ko_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
     "translation_status": "pending_api_key"
   },
   {
@@ -90,21 +162,21 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "2c2aa8ce9ff3db6f",
-    "date": "2026-12-09",
-    "source": "Cleanroom Technology",
+    "id": "79fee9e47aa10319",
+    "date": "2026-12-14",
+    "source": "bloomingbit",
     "source_lang": "EN",
     "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
-    "original_title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
-    "original_summary": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn Cleanroom Technology",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5M1d6a3EzRjVVZFVDTmVCdjBGSDVXQUNpM3RnTXRITUlONEhVbFYzRW1TOUtnSDljaVEyRVktLW5ERVJPcVZtejVpSzJSOHVJU2Jpdw?oc=5",
+    "original_title": "SK Hynix Pushes Japan Chip Packaging Plant in Miyagi, Putting Chey’s Korea-Japan Semiconductor Alliance Into Motion - bloomingbit",
+    "original_summary": "SK Hynix Pushes Japan Chip Packaging Plant in Miyagi, Putting Chey’s Korea-Japan Semiconductor Alliance Into Motion bloomingbit",
     "tags": [
       "Semiconductor"
     ],
-    "ja_title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
-    "ko_title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
-    "ja_summary": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn Cleanroom Technology",
-    "ko_summary": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn Cleanroom Technology",
+    "ja_title": "SK Hynix Pushes Japan Chip Packaging Plant in Miyagi, Putting Chey’s Korea-Japan Semiconductor Alliance Into Motion - bloomingbit",
+    "ko_title": "SK Hynix Pushes Japan Chip Packaging Plant in Miyagi, Putting Chey’s Korea-Japan Semiconductor Alliance Into Motion - bloomingbit",
+    "ja_summary": "SK Hynix Pushes Japan Chip Packaging Plant in Miyagi, Putting Chey’s Korea-Japan Semiconductor Alliance Into Motion bloomingbit",
+    "ko_summary": "SK Hynix Pushes Japan Chip Packaging Plant in Miyagi, Putting Chey’s Korea-Japan Semiconductor Alliance Into Motion bloomingbit",
     "translation_status": "pending_api_key"
   }
 ]
