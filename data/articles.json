@@ -18,21 +18,21 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "9dc0d5b4e9dd962e",
+    "id": "1705a2d202232eb8",
     "date": "2026-12-20",
-    "source": "Focus Taiwan",
+    "source": "Taipei Times",
     "source_lang": "EN",
     "category": "Security",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMUR6QW5JUnVvLU80aWFEaVd4UjUzcExINXZROWFlVjN5Rmw0QW1DZkpTQ1Zoc0lVZmZTMFZvNnVETUFRSmMxb1pmUDFyYjlLRVdTR3V2WQ?oc=5",
-    "original_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
-    "original_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy Focus Taiwan",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Zl81OVJKb2R6cjE4NURCQjRfWlV1dGI5RWJ6ZjZBYjZJME9ueWpYV1ZnSGo4bU1HeE9xYUszYUJRRko2Zm9KLUtQVXNRLV9oMHhMX1RlSllxYlh4UmN6cTlCUEU0cnVoT2plU0MzNzJlVzBxT2UxWjVR?oc=5",
+    "original_title": "Taiwan Strait stability vital to India’s interests: Taiwan envoy - Taipei Times",
+    "original_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
     "tags": [
       "Security"
     ],
-    "ja_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
-    "ko_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
-    "ja_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy Focus Taiwan",
-    "ko_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy Focus Taiwan",
+    "ja_title": "Taiwan Strait stability vital to India’s interests: Taiwan envoy - Taipei Times",
+    "ko_title": "Taiwan Strait stability vital to India’s interests: Taiwan envoy - Taipei Times",
+    "ja_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
+    "ko_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
     "translation_status": "pending_api_key"
   },
   {
@@ -54,24 +54,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "e09e942fec418c03",
-    "date": "2026-12-18",
-    "source": "IntelliNews",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHd5dk9EZ1duWUt2SUdxMjdKdXVCZUxLLTZjYzRpNGQtUjJPWlZyZEFnTnlsU190ekhNdTZCcHpSWG5RbUI4YzRiNWlTMzh5ZjlzVlVKemFWYzdUWEhNWVg4OTE3ZEU1Y29YZjBVMTJ0b3FicWkxUEI2TnhtUndIMkxmVGJxck0tOWdOS0xILXRjcTdyRFJubjJuN3pvVkVydnFZ?oc=5",
-    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "9d36d582d245eee7",
     "date": "2026-12-18",
     "source": "Businesskorea",
@@ -87,6 +69,24 @@
     "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
     "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "414889551a98ec1e",
+    "date": "2026-12-18",
+    "source": "Yahoo Finance",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQThkeXNGY1NYZWd4YjFvZHBDSUJYYXNLb0NudmQ0ZWltSGlMdTNVcExRQWo2TS1kcGtVckJjV2hESlVUM2QtdXZnY0ExVWJhb19rT2tLeWNRVmVidktuWWJTREk0dXVpcHcyUW9TTzB2bTlDNXF6UXBtLTJLRXNUcE10dnRXQ2tUM2EzeXVzUHBDWVVocUFjbVZHNA?oc=5",
+    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - Yahoo Finance",
+    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea Yahoo Finance",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - Yahoo Finance",
+    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - Yahoo Finance",
+    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea Yahoo Finance",
+    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea Yahoo Finance",
     "translation_status": "pending_api_key"
   },
   {
@@ -159,24 +159,6 @@
     "ko_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
     "ja_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
     "ko_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "d0b0f04b865b0b97",
-    "date": "2026-12-15",
-    "source": "동아비즈니스리뷰",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iZW1ncVlzemhKcV9pX1Q4RlozeVljUWZBVUdtX0QzLUc2V3piLThGaTlLbl9LZ2g4XzZxVXB2R1I0VnlXUmh3SzlBYmszaUF6MmxPbGJjS1NMT3h5Vjd2X2RR?oc=5",
-    "original_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
-    "original_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
-    "ko_title": "SK Hynix Plans Chip Packaging Plant in Miyagi - 동아비즈니스리뷰",
-    "ja_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
-    "ko_summary": "SK Hynix Plans Chip Packaging Plant in Miyagi 동아비즈니스리뷰",
     "translation_status": "pending_api_key"
   },
   {
