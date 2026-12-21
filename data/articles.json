@@ -1,38 +1,20 @@
 [
   {
-    "id": "a359955db862a2d8",
+    "id": "f834a166ea0686d8",
     "date": "2026-12-21",
     "source": "BigGo Finance",
     "source_lang": "EN",
     "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZcjVNUmxCV1BlWVNQOEtFNVBKN2pockJjU2dhRnJMNmVIbWhybFJla29IUE4zN2oxVGtDYUNsZWdSUnFRcGNYSFR1dkcxQUFRUkVqMHpwMDBXT1ZoNDcyZFNRcUhGQ00tbW81cFhVWTAyOGtUOUE?oc=5",
-    "original_title": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? - BigGo Finance",
-    "original_summary": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDZGpKd2g5S003SEVTSWxmU1pUR09LZGtFazE2MVN6Ulg2Vml0NzdycUNwaWJFYU8tVEVSRDQyR2M3SXFZWmhnMTBFWkh2X2YxUEZwN2pmQkNJOUVkTnUySHNsS2tLY0o5X2ZnVjFweGI4ZG01bVE?oc=5",
+    "original_title": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants - BigGo Finance",
+    "original_summary": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants BigGo Finance",
     "tags": [
       "Semiconductor"
     ],
-    "ja_title": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? - BigGo Finance",
-    "ko_title": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? - BigGo Finance",
-    "ja_summary": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? BigGo Finance",
-    "ko_summary": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? BigGo Finance",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "54465c4aa6521e5b",
-    "date": "2026-12-21",
-    "source": "digitimes",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUjVtZm8zVENYQl9SMHJhLUhFQUNNMmZrMTMxSnczanBWRks5M0pwWGt3MVJnMjVsUXBCeHBvVmF2Qm9GaFhrM09YNmNucGFHMFR0SGdsaE5NeUhCTkVaYjN6akFaMldEb2JESUZLU0RjUW9PX2UtRy1IeEVXME5sX2xJcWFvMnZSM0JzRC1LTzBoMjYt?oc=5",
-    "original_title": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges - digitimes",
-    "original_summary": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges digitimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges - digitimes",
-    "ko_title": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges - digitimes",
-    "ja_summary": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges digitimes",
-    "ko_summary": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges digitimes",
+    "ja_title": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants - BigGo Finance",
+    "ko_title": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants - BigGo Finance",
+    "ja_summary": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants BigGo Finance",
+    "ko_summary": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants BigGo Finance",
     "translation_status": "pending_api_key"
   },
   {
@@ -69,42 +51,6 @@
     "ko_title": "Taiwan Strait stability vital to India’s interests: Taiwan envoy - Taipei Times",
     "ja_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
     "ko_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "50e60d3b54bb5258",
-    "date": "2026-12-19",
-    "source": "Electronic Products & Technology",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VYWEzbzB5Q1BFYTBnUGJLcXczbnR5cW1KNGZFRnRwQlZxVFBzNG1DTzlCX1JfeEVfRVZZNUtSVzNyejhqRjdSME9CamZxRC1OSEJ0TnlGUVJVOUZvQjI5ek14cnA5YlFUTW5YUjAzd2xZN281Mjl3OC1iaXNuME0?oc=5",
-    "original_title": "SIA applauds chip initiatives by Samsung – TSMC in Texas - Electronic Products & Technology",
-    "original_summary": "SIA applauds chip initiatives by Samsung – TSMC in Texas Electronic Products & Technology",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "SIA applauds chip initiatives by Samsung – TSMC in Texas - Electronic Products & Technology",
-    "ko_title": "SIA applauds chip initiatives by Samsung – TSMC in Texas - Electronic Products & Technology",
-    "ja_summary": "SIA applauds chip initiatives by Samsung – TSMC in Texas Electronic Products & Technology",
-    "ko_summary": "SIA applauds chip initiatives by Samsung – TSMC in Texas Electronic Products & Technology",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "4ace633baca1f1cf",
-    "date": "2026-12-19",
-    "source": "TradingKey",
-    "source_lang": "EN",
-    "category": "Japan-Korea",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcFRpR3JfZWFLb2lkOHZodlQzT0IxdUNLVGg0VER1NmQ4dXgxam43aWJQZk9ZS3c2bUhmbzVXUU1sbjFsQ01hb2c2ajBOWUpZYU1VVVhXczV2eHhWbXA0R1NXTHNEa0ZTaVplNjNoRWtNSVNSMHdjem5xX1RtQ0QwcmpQZ0VfWTcweW9xa1RCYjNDLVg5R3lJREdQVzk3N19nR2VQVG9QZ0pFbUVZLXlGc0lsTlpfaXFjcDJNY2VsTnFfQTgwQzlleUUtZ1JLT2FxdkdpSVNaMVA1M3RXUmF6VlNKSVhnS2c?oc=5",
-    "original_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
-    "original_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
-    "tags": [
-      "Japan-Korea"
-    ],
-    "ja_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
-    "ko_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
-    "ja_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
-    "ko_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
     "translation_status": "pending_api_key"
   },
   {
@@ -216,24 +162,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "44d9e599f7bac3f6",
-    "date": "2026-12-15",
-    "source": "Nikkei Asia",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2ZvRkxnRm5aLURGU0JLY0ZlZEh3THhVcGp3YmgwTnlFRGFPTkZEMU1sRFd2Q3YwWFZtajhnS3k1UWtnaWZnbk9xOUx1WlhHSi1VOXhhX1lrS2twS0tTUG4wZDBIVk5JV3R6LUtFUnhQTWFWTEY5MnlpSVZrWGFoZFMwYnc2NE5pbXJZdF9BRW9LcnJpR01rdS1ZYXg2Qy1PdF9VbkhreHBvV0tRUXdiQ21va0R0OFRxaVE?oc=5",
-    "original_title": "Intel works with Japan's Toray to solve chip-packaging bottleneck - Nikkei Asia",
-    "original_summary": "Intel works with Japan's Toray to solve chip-packaging bottleneck Nikkei Asia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Intel works with Japan's Toray to solve chip-packaging bottleneck - Nikkei Asia",
-    "ko_title": "Intel works with Japan's Toray to solve chip-packaging bottleneck - Nikkei Asia",
-    "ja_summary": "Intel works with Japan's Toray to solve chip-packaging bottleneck Nikkei Asia",
-    "ko_summary": "Intel works with Japan's Toray to solve chip-packaging bottleneck Nikkei Asia",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "0b441b19ca54a944",
     "date": "2026-12-15",
     "source": "digitimes",
@@ -252,21 +180,21 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "87d81792d23ea4e6",
-    "date": "2026-12-14",
-    "source": "天下雜誌",
+    "id": "368d74d30d41dbde",
+    "date": "2026-12-11",
+    "source": "TelecomLead",
     "source_lang": "EN",
     "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWjQ1OEl1akNxb3VtYUlFX2ZXOGVJVnhBNXlkZkRMQldxa183NW8wTTNNektsX2g0cU5Wb21aRExabXYtLTlobkk4eXA2aEw3LW92NzA2b2haNGpFM0VNNVBweFJTQ1E?oc=5",
-    "original_title": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only - 天下雜誌",
-    "original_summary": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only 天下雜誌",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNC1Qc0RsWUdCbWZoRXo0NXVoZWNvcEdvQWVpeWhReFlueGFIMTBBYnZlQ1JSTkZXOFAtdEs5Zm05NmVpT3d5ekN0QXpIZi1leW9tU3lSczdpbXZXbUdUbFlKWW0xeUFRbkZyN1dVZmlDb1NVM0hxd1EyRmJMWjFBam4zdS1EWWhPLWw4SDg2em1RR2szQjdfN21wWXlpUTgwbU93M1pqSWdQRm_SAbMBQVVfeXFMTkw5N0RKYTk3anFFVFpoQUcxbk85azc3MjB3bVRFSGFrcXljLTFtVDY3d1g4Z2ltaF9kSnotS24yQnNWdU1pNlZMWEQtY1VWYUtIYkx3emk2aUZVc1U2X203ZTNPZlhUYlh6ckhKQ2xMUzNpb0JFZ3FUWVJERFRtMWkzejI3LTZZZHNjVEtWVWhUbHlud1NPOEVCRWdQbHBhM1g1UEZYTW04WDZZVTRQRGVYRms?oc=5",
+    "original_title": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC - TelecomLead",
+    "original_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
     "tags": [
       "Semiconductor"
     ],
-    "ja_title": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only - 天下雜誌",
-    "ko_title": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only - 天下雜誌",
-    "ja_summary": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only 天下雜誌",
-    "ko_summary": "How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only 天下雜誌",
+    "ja_title": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC - TelecomLead",
+    "ko_title": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC - TelecomLead",
+    "ja_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
+    "ko_summary": "Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead",
     "translation_status": "pending_api_key"
   }
 ]
