@@ -178,5 +178,23 @@
     "ja_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
     "ko_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
     "translation_status": "pending_api_key"
+  },
+  {
+    "id": "5a3145aec08cfcfd",
+    "date": "2026-12-14",
+    "source": "Nikkei Asia",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUZMOFB0MWlKZWJCd3JHSmU2MnFNUE5jY09talAzUWtyd2FPSEllYUdaN0NfNWNlSkdXa3dySzl6aUtIa2pJbGdhLWsxdHR2ZmlobzZWZFB2dFVYendhOWR1c1ZmSXZaLWwteVpNU19VelZSTDVOZmxZNGRzWmJfaWJNZVZRQ3BxN2d0WG9IRUhfeURuZDZYQWxUUEhGNDlwbEFLempPNGRTaEt5QThR?oc=5",
+    "original_title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
+    "original_summary": "South Korea's SK Hynix to build first-ever Japan chip fab Nikkei Asia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
+    "ko_title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
+    "ja_summary": "South Korea's SK Hynix to build first-ever Japan chip fab Nikkei Asia",
+    "ko_summary": "South Korea's SK Hynix to build first-ever Japan chip fab Nikkei Asia",
+    "translation_status": "pending_api_key"
   }
 ]
