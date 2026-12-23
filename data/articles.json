@@ -1,23 +1,5 @@
 [
   {
-    "id": "f834a166ea0686d8",
-    "date": "2026-12-21",
-    "source": "BigGo Finance",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDZGpKd2g5S003SEVTSWxmU1pUR09LZGtFazE2MVN6Ulg2Vml0NzdycUNwaWJFYU8tVEVSRDQyR2M3SXFZWmhnMTBFWkh2X2YxUEZwN2pmQkNJOUVkTnUySHNsS2tLY0o5X2ZnVjFweGI4ZG01bVE?oc=5",
-    "original_title": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants - BigGo Finance",
-    "original_summary": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants BigGo Finance",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants - BigGo Finance",
-    "ko_title": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants - BigGo Finance",
-    "ja_summary": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants BigGo Finance",
-    "ko_summary": "Taiwan's Chiayi Science Park Phase 3 Expansion Kicks Off; TSMC Reportedly Plans 5 Additional Advanced Packaging Plants BigGo Finance",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "fa66516fa2486f98",
     "date": "2026-12-20",
     "source": "Taiwan News",
@@ -54,6 +36,24 @@
     "translation_status": "pending_api_key"
   },
   {
+    "id": "e09e942fec418c03",
+    "date": "2026-12-18",
+    "source": "IntelliNews",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHd5dk9EZ1duWUt2SUdxMjdKdXVCZUxLLTZjYzRpNGQtUjJPWlZyZEFnTnlsU190ekhNdTZCcHpSWG5RbUI4YzRiNWlTMzh5ZjlzVlVKemFWYzdUWEhNWVg4OTE3ZEU1Y29YZjBVMTJ0b3FicWkxUEI2TnhtUndIMkxmVGJxck0tOWdOS0xILXRjcTdyRFJubjJuN3pvVkVydnFZ?oc=5",
+    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "9d36d582d245eee7",
     "date": "2026-12-18",
     "source": "Businesskorea",
@@ -69,24 +69,6 @@
     "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
     "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "414889551a98ec1e",
-    "date": "2026-12-18",
-    "source": "Yahoo Finance",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQThkeXNGY1NYZWd4YjFvZHBDSUJYYXNLb0NudmQ0ZWltSGlMdTNVcExRQWo2TS1kcGtVckJjV2hESlVUM2QtdXZnY0ExVWJhb19rT2tLeWNRVmVidktuWWJTREk0dXVpcHcyUW9TTzB2bTlDNXF6UXBtLTJLRXNUcE10dnRXQ2tUM2EzeXVzUHBDWVVocUFjbVZHNA?oc=5",
-    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - Yahoo Finance",
-    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea Yahoo Finance",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - Yahoo Finance",
-    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - Yahoo Finance",
-    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea Yahoo Finance",
-    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea Yahoo Finance",
     "translation_status": "pending_api_key"
   },
   {
