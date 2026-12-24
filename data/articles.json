@@ -36,24 +36,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "e09e942fec418c03",
-    "date": "2026-12-18",
-    "source": "IntelliNews",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHd5dk9EZ1duWUt2SUdxMjdKdXVCZUxLLTZjYzRpNGQtUjJPWlZyZEFnTnlsU190ekhNdTZCcHpSWG5RbUI4YzRiNWlTMzh5ZjlzVlVKemFWYzdUWEhNWVg4OTE3ZEU1Y29YZjBVMTJ0b3FicWkxUEI2TnhtUndIMkxmVGJxck0tOWdOS0xILXRjcTdyRFJubjJuN3pvVkVydnFZ?oc=5",
-    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "9d36d582d245eee7",
     "date": "2026-12-18",
     "source": "Businesskorea",
@@ -108,24 +90,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "0761b04b5619db37",
-    "date": "2026-12-17",
-    "source": "Businesskorea",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBta1BSWDJpMk9pSVhjRFVEeHpaNnFoSWNmRm9XN3hhQTk4VlQ2ak5MZGh1cE1pMm5fbS0tT21mSEN1Vnpia01RTnNiUUwwTjNBNHl3TEt3VFUtQ1JZT0N6U2c5NEZMY3ZWd1hCcjNfWDNoLUpf?oc=5",
-    "original_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
-    "original_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
-    "ko_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
-    "ja_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "ko_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "b4e7f55d121322ab",
     "date": "2026-12-16",
     "source": "Semiconductor Industry Association | SIA",
@@ -159,24 +123,6 @@
     "ko_title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case - digitimes",
     "ja_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
     "ko_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "5a3145aec08cfcfd",
-    "date": "2026-12-14",
-    "source": "Nikkei Asia",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUZMOFB0MWlKZWJCd3JHSmU2MnFNUE5jY09talAzUWtyd2FPSEllYUdaN0NfNWNlSkdXa3dySzl6aUtIa2pJbGdhLWsxdHR2ZmlobzZWZFB2dFVYendhOWR1c1ZmSXZaLWwteVpNU19VelZSTDVOZmxZNGRzWmJfaWJNZVZRQ3BxN2d0WG9IRUhfeURuZDZYQWxUUEhGNDlwbEFLempPNGRTaEt5QThR?oc=5",
-    "original_title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
-    "original_summary": "South Korea's SK Hynix to build first-ever Japan chip fab Nikkei Asia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
-    "ko_title": "South Korea's SK Hynix to build first-ever Japan chip fab - Nikkei Asia",
-    "ja_summary": "South Korea's SK Hynix to build first-ever Japan chip fab Nikkei Asia",
-    "ko_summary": "South Korea's SK Hynix to build first-ever Japan chip fab Nikkei Asia",
     "translation_status": "pending_api_key"
   }
 ]
