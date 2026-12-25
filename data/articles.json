@@ -1,5 +1,23 @@
 [
   {
+    "id": "90fe89b15debf95d",
+    "date": "2026-12-25",
+    "source": "中華民國僑務委員會",
+    "source_lang": "EN",
+    "category": "Security",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeUVrT2JYeC1YUnZNV0s5RTN0dUpEc2FEcV9jbTFXclRnTUxTc0pYNS1BaUR0ZHFpcUNLR0NQTHZXRGphUkMzdEMyUGt2Tm1TeXpJcTVkTl9SbmFIang0ajU4QXlyb0N1XzNJVVZzZTQxQjlCQjNBbTVR?oc=5",
+    "original_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
+    "original_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
+    "tags": [
+      "Security"
+    ],
+    "ja_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
+    "ko_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
+    "ja_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
+    "ko_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "1967082a7f3cd1bd",
     "date": "2026-12-25",
     "source": "Seoul Economic Daily",
@@ -15,6 +33,24 @@
     "ko_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
     "ja_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
     "ko_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "c319083cb5d25488",
+    "date": "2026-12-23",
+    "source": "BigGo Finance",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WS2xEVlNEb1cyMVMxY1FTS2MyM2tOZXlQb2ZkaWZJTk5MUHlaT3VONWloTy1mWTk2a1g5RldiSjhuLXlpXzVFTVljamJ5M3AxdVMwYzBvaUFaWGFmS1g2SGVzcHJscHljeTNEaFN4ZUl3bEdvSHc?oc=5",
+    "original_title": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging - BigGo Finance",
+    "original_summary": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging BigGo Finance",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging - BigGo Finance",
+    "ko_title": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging - BigGo Finance",
+    "ja_summary": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging BigGo Finance",
+    "ko_summary": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging BigGo Finance",
     "translation_status": "pending_api_key"
   },
   {
@@ -69,24 +105,6 @@
     "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
     "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
     "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "9d36d582d245eee7",
-    "date": "2026-12-18",
-    "source": "Businesskorea",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SbUc0c2VpcnNlOTNrWjFXRkEzMmZtLUhuV0JMcHFXdkZBeTYzV2xqSEJDR1FnTFd0bVB0R0M1aDF6ZG5WdjZYb2F0ZUoyWnpaZm1KRHYyVUJVdGJGT29pRmFwTzdDQmVIcDloOEtjMDRMeFhj?oc=5",
-    "original_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
-    "original_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
-    "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
-    "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
-    "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "translation_status": "pending_api_key"
   },
   {
