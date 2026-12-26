@@ -18,6 +18,24 @@
     "translation_status": "pending_api_key"
   },
   {
+    "id": "1967082a7f3cd1bd",
+    "date": "2026-12-25",
+    "source": "Seoul Economic Daily",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXBCZHl2M3BEakNZbFlnOHlCOHFwdmQxbGQyZUFLbWEtcWw3NlNreFhWWjM0LTJuYlFvSWZJQzFTdUx3d2VCX1ZfcUwycVFJS0xEZFBJbkc4d2NhVExvZm5FekdnSXdfQmFOckI5RjM5SENra25UVzBoMmtpazZqbUdyT1N2Mnd2Y2x0dXRwSmloczVNamJiMHNQNA?oc=5",
+    "original_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
+    "original_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
+    "ko_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
+    "ja_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
+    "ko_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "c319083cb5d25488",
     "date": "2026-12-23",
     "source": "BigGo Finance",
@@ -123,6 +141,24 @@
     "ko_title": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production - 조선일보",
     "ja_summary": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production 조선일보",
     "ko_summary": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production 조선일보",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "0761b04b5619db37",
+    "date": "2026-12-17",
+    "source": "Businesskorea",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBta1BSWDJpMk9pSVhjRFVEeHpaNnFoSWNmRm9XN3hhQTk4VlQ2ak5MZGh1cE1pMm5fbS0tT21mSEN1Vnpia01RTnNiUUwwTjNBNHl3TEt3VFUtQ1JZT0N6U2c5NEZMY3ZWd1hCcjNfWDNoLUpf?oc=5",
+    "original_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "original_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "ko_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
+    "ja_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
+    "ko_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
     "translation_status": "pending_api_key"
   },
   {
