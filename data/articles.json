@@ -1,5 +1,23 @@
 [
   {
+    "id": "4ace633baca1f1cf",
+    "date": "2026-12-26",
+    "source": "TradingKey",
+    "source_lang": "EN",
+    "category": "Japan-Korea",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcFRpR3JfZWFLb2lkOHZodlQzT0IxdUNLVGg0VER1NmQ4dXgxam43aWJQZk9ZS3c2bUhmbzVXUU1sbjFsQ01hb2c2ajBOWUpZYU1VVVhXczV2eHhWbXA0R1NXTHNEa0ZTaVplNjNoRWtNSVNSMHdjem5xX1RtQ0QwcmpQZ0VfWTcweW9xa1RCYjNDLVg5R3lJREdQVzk3N19nR2VQVG9QZ0pFbUVZLXlGc0lsTlpfaXFjcDJNY2VsTnFfQTgwQzlleUUtZ1JLT2FxdkdpSVNaMVA1M3RXUmF6VlNKSVhnS2c?oc=5",
+    "original_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "original_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "tags": [
+      "Japan-Korea"
+    ],
+    "ja_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "ko_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
+    "ja_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "ko_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "90fe89b15debf95d",
     "date": "2026-12-25",
     "source": "中華民國僑務委員會",
@@ -36,24 +54,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "c319083cb5d25488",
-    "date": "2026-12-23",
-    "source": "BigGo Finance",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WS2xEVlNEb1cyMVMxY1FTS2MyM2tOZXlQb2ZkaWZJTk5MUHlaT3VONWloTy1mWTk2a1g5RldiSjhuLXlpXzVFTVljamJ5M3AxdVMwYzBvaUFaWGFmS1g2SGVzcHJscHljeTNEaFN4ZUl3bEdvSHc?oc=5",
-    "original_title": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging - BigGo Finance",
-    "original_summary": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging BigGo Finance",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging - BigGo Finance",
-    "ko_title": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging - BigGo Finance",
-    "ja_summary": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging BigGo Finance",
-    "ko_summary": "TSMC Plans to Acquire AUO's Two Central Taiwan Science Park Plants for Over NT$30 Billion, Betting on Next-Gen Panel-Level Packaging BigGo Finance",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "fa66516fa2486f98",
     "date": "2026-12-20",
     "source": "Taiwan News",
@@ -87,24 +87,6 @@
     "ko_title": "Taiwan Strait stability vital to India’s interests: Taiwan envoy - Taipei Times",
     "ja_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
     "ko_summary": "Taiwan Strait stability vital to India’s interests: Taiwan envoy Taipei Times",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "9d36d582d245eee7",
-    "date": "2026-12-18",
-    "source": "Businesskorea",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SbUc0c2VpcnNlOTNrWjFXRkEzMmZtLUhuV0JMcHFXdkZBeTYzV2xqSEJDR1FnTFd0bVB0R0M1aDF6ZG5WdjZYb2F0ZUoyWnpaZm1KRHYyVUJVdGJGT29pRmFwTzdDQmVIcDloOEtjMDRMeFhj?oc=5",
-    "original_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
-    "original_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
-    "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
-    "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
-    "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "translation_status": "pending_api_key"
   },
   {
