@@ -18,24 +18,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "1967082a7f3cd1bd",
-    "date": "2026-12-25",
-    "source": "Seoul Economic Daily",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXBCZHl2M3BEakNZbFlnOHlCOHFwdmQxbGQyZUFLbWEtcWw3NlNreFhWWjM0LTJuYlFvSWZJQzFTdUx3d2VCX1ZfcUwycVFJS0xEZFBJbkc4d2NhVExvZm5FekdnSXdfQmFOckI5RjM5SENra25UVzBoMmtpazZqbUdyT1N2Mnd2Y2x0dXRwSmloczVNamJiMHNQNA?oc=5",
-    "original_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
-    "original_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
-    "ko_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
-    "ja_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
-    "ko_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "c319083cb5d25488",
     "date": "2026-12-23",
     "source": "BigGo Finance",
@@ -90,21 +72,21 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "e09e942fec418c03",
+    "id": "9d36d582d245eee7",
     "date": "2026-12-18",
-    "source": "IntelliNews",
+    "source": "Businesskorea",
     "source_lang": "EN",
     "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHd5dk9EZ1duWUt2SUdxMjdKdXVCZUxLLTZjYzRpNGQtUjJPWlZyZEFnTnlsU190ekhNdTZCcHpSWG5RbUI4YzRiNWlTMzh5ZjlzVlVKemFWYzdUWEhNWVg4OTE3ZEU1Y29YZjBVMTJ0b3FicWkxUEI2TnhtUndIMkxmVGJxck0tOWdOS0xILXRjcTdyRFJubjJuN3pvVkVydnFZ?oc=5",
-    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SbUc0c2VpcnNlOTNrWjFXRkEzMmZtLUhuV0JMcHFXdkZBeTYzV2xqSEJDR1FnTFd0bVB0R0M1aDF6ZG5WdjZYb2F0ZUoyWnpaZm1KRHYyVUJVdGJGT29pRmFwTzdDQmVIcDloOEtjMDRMeFhj?oc=5",
+    "original_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
+    "original_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "tags": [
       "Semiconductor"
     ],
-    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
-    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
-    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "ja_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
+    "ko_title": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas - Businesskorea",
+    "ja_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
+    "ko_summary": "[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas Businesskorea",
     "translation_status": "pending_api_key"
   },
   {
@@ -144,24 +126,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "0761b04b5619db37",
-    "date": "2026-12-17",
-    "source": "Businesskorea",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBta1BSWDJpMk9pSVhjRFVEeHpaNnFoSWNmRm9XN3hhQTk4VlQ2ak5MZGh1cE1pMm5fbS0tT21mSEN1Vnpia01RTnNiUUwwTjNBNHl3TEt3VFUtQ1JZT0N6U2c5NEZMY3ZWd1hCcjNfWDNoLUpf?oc=5",
-    "original_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
-    "original_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
-    "ko_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
-    "ja_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "ko_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "b4e7f55d121322ab",
     "date": "2026-12-16",
     "source": "Semiconductor Industry Association | SIA",
@@ -177,24 +141,6 @@
     "ko_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
     "ja_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
     "ko_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "0b441b19ca54a944",
-    "date": "2026-12-15",
-    "source": "digitimes",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2kwRktyTnUtYm9sNFFONFBScEhHSUNKN2lDRW5vTVJHUHpCNWVjMnMteHgwckFKUllpdnROVE5mZzh1RjdockFlTUplQjQ5NFBGQnZmOVNzTElOS2ZKS2xPa2RjRWJ2dG84WFZhNXhHODNsbFFUdVI3c1phY25ZSXBWOFo2aDd4b2kxSnU4QjdqcVhXbm91Tm5RSVpGdw?oc=5",
-    "original_title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case - digitimes",
-    "original_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case - digitimes",
-    "ko_title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case - digitimes",
-    "ja_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
-    "ko_summary": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case digitimes",
     "translation_status": "pending_api_key"
   }
 ]
