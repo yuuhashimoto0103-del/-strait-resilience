@@ -90,21 +90,21 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "e762d6bb0065fe62",
-    "date": "2026-12-17",
-    "source": "매일경제",
+    "id": "e09e942fec418c03",
+    "date": "2026-12-18",
+    "source": "IntelliNews",
     "source_lang": "EN",
     "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ZkdGTUg1MUhRVHBpWUowNm91VlNzdmdOemJJemRuMVoySE43UlZXdFA1T3U3T1VMdWpzb2xLck9kR2VZZGtlRGFoS2pmV0tfTTdn?oc=5",
-    "original_title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
-    "original_summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHd5dk9EZ1duWUt2SUdxMjdKdXVCZUxLLTZjYzRpNGQtUjJPWlZyZEFnTnlsU190ekhNdTZCcHpSWG5RbUI4YzRiNWlTMzh5ZjlzVlVKemFWYzdUWEhNWVg4OTE3ZEU1Y29YZjBVMTJ0b3FicWkxUEI2TnhtUndIMkxmVGJxck0tOWdOS0xILXRjcTdyRFJubjJuN3pvVkVydnFZ?oc=5",
+    "original_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "original_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
     "tags": [
       "Semiconductor"
     ],
-    "ja_title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
-    "ko_title": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf - 매일경제",
-    "ja_summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf 매일경제",
-    "ko_summary": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf 매일경제",
+    "ja_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "ko_title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea - IntelliNews",
+    "ja_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
+    "ko_summary": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea IntelliNews",
     "translation_status": "pending_api_key"
   },
   {
@@ -141,24 +141,6 @@
     "ko_title": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge - Businesskorea",
     "ja_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
     "ko_summary": "[Focus] Japan-Taiwan Chip Alliance Challenges Korea’s Tech Edge Businesskorea",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "b4e7f55d121322ab",
-    "date": "2026-12-16",
-    "source": "Semiconductor Industry Association | SIA",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3BQT0ZXekVwWXVTUjJ6QlVCNDJNamxoQ0MyUHJSSGhvSy1FSTNzU0RkeU1GSzNQNlltNnBMWUN6NFNtamxuU1N5TGE2cjZCcDVVVlRCQjUwVUdFbDBib19TMVZTVEtCakRTRlJPWjkyT2N0alUtUlFTMEV1TVN6aUpmVlhKb191QXNXNUZVeFJlUUZXMVlLcjI0a2ZyMnU5anBvRE45VnVCRm9RbjQ3d010R3B2eDQySnJz?oc=5",
-    "original_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
-    "original_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
-    "ko_title": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas - Semiconductor Industry Association | SIA",
-    "ja_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
-    "ko_summary": "SIA Applauds Major Semiconductor Manufacturing Investments by Samsung and TSMC in Texas Semiconductor Industry Association | SIA",
     "translation_status": "pending_api_key"
   }
 ]
