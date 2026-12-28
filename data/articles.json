@@ -1,23 +1,5 @@
 [
   {
-    "id": "79df101288f9794e",
-    "date": "2026-12-27",
-    "source": "TradingKey",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHAzazlpbUdCc21oSjFIN1lFUHoxcW5xbm5oSEdkRm5kbDE1OEtIbWxtNzAzQ0FYUjctS3FNNUNOUGlIN2NOMUZ5WWxvWnlCTXlhakFFTHZpbEdsNGtkTFRUWWpwZFFsMWE2V1k3Y1F5N3BtMUx5ZUdYTWNrSU0takxxU3UzWXZ4bEg3bDIwSEVXN05tX3FnWXVKUDhvb1FJSWxhSWs4b1Y?oc=5",
-    "original_title": "AI Custom Chip Stocks Roundup: Beyond Broadcom, Which Deserves More Attention Among Marvell Technology, TSMC, and Amkor? - TradingKey",
-    "original_summary": "AI Custom Chip Stocks Roundup: Beyond Broadcom, Which Deserves More Attention Among Marvell Technology, TSMC, and Amkor? TradingKey",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "AI Custom Chip Stocks Roundup: Beyond Broadcom, Which Deserves More Attention Among Marvell Technology, TSMC, and Amkor? - TradingKey",
-    "ko_title": "AI Custom Chip Stocks Roundup: Beyond Broadcom, Which Deserves More Attention Among Marvell Technology, TSMC, and Amkor? - TradingKey",
-    "ja_summary": "AI Custom Chip Stocks Roundup: Beyond Broadcom, Which Deserves More Attention Among Marvell Technology, TSMC, and Amkor? TradingKey",
-    "ko_summary": "AI Custom Chip Stocks Roundup: Beyond Broadcom, Which Deserves More Attention Among Marvell Technology, TSMC, and Amkor? TradingKey",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "4ace633baca1f1cf",
     "date": "2026-12-26",
     "source": "TradingKey",
@@ -36,24 +18,6 @@
     "translation_status": "pending_api_key"
   },
   {
-    "id": "32c448e9754f6722",
-    "date": "2026-12-26",
-    "source": "Nasdaq",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUpaVzFpNWZNRVFsSVFvMTRLMkVyeVBZa25VdU1SbEkwdTJveFR3ZHlNRGJadDJWbmJucGlEWUlMbzFlbDlsOGV6Und1azdrMlo5QXM0UEF2ekV3Y2hHZ2JnekstMFB1bWM1dFluTzNlMXZJb19OT1RJQW9samJEb1BQbWRoODFQSW12Q1NiWHlFSHVMb3JyWU4ydTQ5eUNsem0tTFhNOUVhNDF4aVlIWXo4dzJLZw?oc=5",
-    "original_title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Nasdaq",
-    "original_summary": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. Nasdaq",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Nasdaq",
-    "ko_title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Nasdaq",
-    "ja_summary": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. Nasdaq",
-    "ko_summary": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. Nasdaq",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "90fe89b15debf95d",
     "date": "2026-12-25",
     "source": "中華民國僑務委員會",
@@ -69,42 +33,6 @@
     "ko_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
     "ja_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
     "ko_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "8874ae16a3c9b87b",
-    "date": "2026-12-25",
-    "source": "semivision",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVYzeFdNT1JFXzY0aUlYTTd4ZnBnSVNZOENwT1JnczNMbVZoc1JuS2ZucWJkNlQ2TmlQNHdub1gzaG5TWno1OFZGQmMzeHo1SlQ5c0s2Tno1UlFHTk9JYjY2UEdTdFFmcEdZYTFNMFhORkZmMWpRTENCOUMzTm5sMw?oc=5",
-    "original_title": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision",
-    "original_summary": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry semivision",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision",
-    "ko_title": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision",
-    "ja_summary": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry semivision",
-    "ko_summary": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry semivision",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "1967082a7f3cd1bd",
-    "date": "2026-12-25",
-    "source": "Seoul Economic Daily",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXBCZHl2M3BEakNZbFlnOHlCOHFwdmQxbGQyZUFLbWEtcWw3NlNreFhWWjM0LTJuYlFvSWZJQzFTdUx3d2VCX1ZfcUwycVFJS0xEZFBJbkc4d2NhVExvZm5FekdnSXdfQmFOckI5RjM5SENra25UVzBoMmtpazZqbUdyT1N2Mnd2Y2x0dXRwSmloczVNamJiMHNQNA?oc=5",
-    "original_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
-    "original_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
-    "ko_title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable - Seoul Economic Daily",
-    "ja_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
-    "ko_summary": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable Seoul Economic Daily",
     "translation_status": "pending_api_key"
   },
   {
