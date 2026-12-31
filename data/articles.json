@@ -1,23 +1,5 @@
 [
   {
-    "id": "1016dc9a9cc06891",
-    "date": "2026-12-30",
-    "source": "The Straits Times",
-    "source_lang": "EN",
-    "category": "Semiconductor",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOHJpLUZhZnkwZHIzXzlzR0MteEdza1U4SXBudFZKRHJwLUtncWVDUnhhRnR3Z3dueDFseU5OTVYwR2dzZ3hlUGFnMV9VZlBCQ1RYdGFma29HTThJS3d1ODhOZk1GdGw5VWJNOFJINU8zdGp6Xy02YXRvRDFHWVFhd0xCQkFXcUtJMk9FZFBYeHIzd1hhX0JybEJKMXNabDQ3TGpFSE1GYlYyLS1HSGNNS0dXZw?oc=5",
-    "original_title": "China blames Taiwan for betraying its own interests over US chip Bill - The Straits Times",
-    "original_summary": "China blames Taiwan for betraying its own interests over US chip Bill The Straits Times",
-    "tags": [
-      "Semiconductor"
-    ],
-    "ja_title": "China blames Taiwan for betraying its own interests over US chip Bill - The Straits Times",
-    "ko_title": "China blames Taiwan for betraying its own interests over US chip Bill - The Straits Times",
-    "ja_summary": "China blames Taiwan for betraying its own interests over US chip Bill The Straits Times",
-    "ko_summary": "China blames Taiwan for betraying its own interests over US chip Bill The Straits Times",
-    "translation_status": "pending_api_key"
-  },
-  {
     "id": "97e3acda8ae992f0",
     "date": "2026-12-26",
     "source": "The Motley Fool",
@@ -33,24 +15,6 @@
     "ko_title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool",
     "ja_summary": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. The Motley Fool",
     "ko_summary": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. The Motley Fool",
-    "translation_status": "pending_api_key"
-  },
-  {
-    "id": "90fe89b15debf95d",
-    "date": "2026-12-25",
-    "source": "中華民國僑務委員會",
-    "source_lang": "EN",
-    "category": "Security",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeUVrT2JYeC1YUnZNV0s5RTN0dUpEc2FEcV9jbTFXclRnTUxTc0pYNS1BaUR0ZHFpcUNLR0NQTHZXRGphUkMzdEMyUGt2Tm1TeXpJcTVkTl9SbmFIang0ajU4QXlyb0N1XzNJVVZzZTQxQjlCQjNBbTVR?oc=5",
-    "original_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
-    "original_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
-    "tags": [
-      "Security"
-    ],
-    "ja_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
-    "ko_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
-    "ja_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
-    "ko_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
     "translation_status": "pending_api_key"
   }
 ]
