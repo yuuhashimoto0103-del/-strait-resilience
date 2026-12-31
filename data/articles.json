@@ -1,5 +1,23 @@
 [
   {
+    "id": "cf38de142bc96fe2",
+    "date": "2026-12-30",
+    "source": "The Straits Times",
+    "source_lang": "EN",
+    "category": "Semiconductor",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQk93N2QyS3FlMzE2cDlLSmJtYkhheVpNWE9BLUZJNWJLMHU2VGRVbFNuekFQLTBjQ09vTkYxMHdXRTE5NkNEWjB3NEtPSUJzbVZlUDBBek0wR09LekdFWkZ3TXZqcTEwal9NT0E3QXdFb1lxMTFVOXdHVDdnY2VZZ01xOEs0cVBwNHduVG9PQmc0QXJLT1Rma0Y3RFd1VDBFRVAwN09aMFZvR3pGQWwtRUxFU2VtMy1xdlVmNFdFaU8yTlhsUXRlcENueTRLeWM?oc=5",
+    "original_title": "China blames Taiwan for betraying its own interests over US chip bill - The Straits Times",
+    "original_summary": "China blames Taiwan for betraying its own interests over US chip bill The Straits Times",
+    "tags": [
+      "Semiconductor"
+    ],
+    "ja_title": "China blames Taiwan for betraying its own interests over US chip bill - The Straits Times",
+    "ko_title": "China blames Taiwan for betraying its own interests over US chip bill - The Straits Times",
+    "ja_summary": "China blames Taiwan for betraying its own interests over US chip bill The Straits Times",
+    "ko_summary": "China blames Taiwan for betraying its own interests over US chip bill The Straits Times",
+    "translation_status": "pending_api_key"
+  },
+  {
     "id": "97e3acda8ae992f0",
     "date": "2026-12-26",
     "source": "The Motley Fool",
@@ -33,6 +51,24 @@
     "ko_title": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% - TradingKey",
     "ja_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
     "ko_summary": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12% TradingKey",
+    "translation_status": "pending_api_key"
+  },
+  {
+    "id": "90fe89b15debf95d",
+    "date": "2026-12-25",
+    "source": "中華民國僑務委員會",
+    "source_lang": "EN",
+    "category": "Security",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeUVrT2JYeC1YUnZNV0s5RTN0dUpEc2FEcV9jbTFXclRnTUxTc0pYNS1BaUR0ZHFpcUNLR0NQTHZXRGphUkMzdEMyUGt2Tm1TeXpJcTVkTl9SbmFIang0ajU4QXlyb0N1XzNJVVZzZTQxQjlCQjNBbTVR?oc=5",
+    "original_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
+    "original_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
+    "tags": [
+      "Security"
+    ],
+    "ja_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
+    "ko_title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - 中華民國僑務委員會",
+    "ja_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
+    "ko_summary": "Taiwan Strait stability vital to India's interests: Taiwan envoy 中華民國僑務委員會",
     "translation_status": "pending_api_key"
   }
 ]
